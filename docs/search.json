@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "projekte.html",
+    "href": "projekte.html",
+    "title": "Projekte",
+    "section": "",
+    "text": "Naive Diversifizierung am deutschen Kapitalmarkt\n    Bachelorarbeit, 2026\n    \n      Monte-Carlo-Simulation zur Frage, wie viele Aktien ein Anleger am deutschen\n      Markt für eine ausreichende Streuung braucht. Grundlage sind CDAX-Daten von\n      2000 bis 2025.\n    \n  \n  \n    Prognose der Cash-Quote von US-Unternehmen\n    Studienprojekt, 2026\n    \n      Vergleich von sechs Modellen von OLS bis Gradient Boosting, die den\n      Kassenbestand von rund 2.900 US-Unternehmen aus ihren SEC-Bilanzdaten\n      vorhersagen.\n    \n  \n  \n    Kapitalkosten der Delignit AG\n    Seminararbeit, 2026\n    \n      Eigen- und Fremdkapitalkosten eines wenig gehandelten Nebenwerts, ermittelt\n      mit dem CAPM und einer Vergleichsgruppe börsennotierter Unternehmen."
+  },
+  {
+    "objectID": "projekte.html#weitere-projekte",
+    "href": "projekte.html#weitere-projekte",
+    "title": "Projekte",
+    "section": "Weitere Projekte",
+    "text": "Weitere Projekte\n\n  \n    Partnerschaftsgewalt in EU-Staaten\n    Studienprojekt, 2026\n  \n  \n    Wachstum von Straßenbäumen in Hamburg\n    Studienprojekt"
+  },
+  {
+    "objectID": "projekte/baumwachstum-hamburg/index.html",
+    "href": "projekte/baumwachstum-hamburg/index.html",
+    "title": "Wachstum von Straßenbäumen in Hamburg",
+    "section": "",
+    "text": "Arbeit als PDF Code auf GitHub"
+  },
+  {
+    "objectID": "projekte/baumwachstum-hamburg/index.html#fragestellung",
+    "href": "projekte/baumwachstum-hamburg/index.html#fragestellung",
+    "title": "Wachstum von Straßenbäumen in Hamburg",
+    "section": "Fragestellung",
+    "text": "Fragestellung\nDas Projekt untersucht, ob sich das Wachstum von Hamburger Straßenbäumen aus Umweltfaktoren wie Bodenversiegelung, Verkehrsaufkommen und Grundwasserabstand vorhersagen lässt."
+  },
+  {
+    "objectID": "projekte/baumwachstum-hamburg/index.html#vorgehen",
+    "href": "projekte/baumwachstum-hamburg/index.html#vorgehen",
+    "title": "Wachstum von Straßenbäumen in Hamburg",
+    "section": "Vorgehen",
+    "text": "Vorgehen\nGrundlage ist das Straßenbaumkataster aus dem Hamburger Transparenzportal. Die Umweltdaten habe ich über räumliche Verknüpfungen jedem Baum zugeordnet. Als Zielgröße dient die durchschnittliche jährliche Zunahme des Stammumfangs von Bäumen, die seit mindestens 15 Jahren stehen. Modelliert habe ich mit linearer Regression und Regressionsbäumen."
+  },
+  {
+    "objectID": "projekte/baumwachstum-hamburg/index.html#ergebnisse",
+    "href": "projekte/baumwachstum-hamburg/index.html#ergebnisse",
+    "title": "Wachstum von Straßenbäumen in Hamburg",
+    "section": "Ergebnisse",
+    "text": "Ergebnisse\nDie Baumgattung als zusätzliche Variable und eine logarithmische Transformation der Standzeit haben die erklärte Varianz mehr als verdoppelt. Der Regressionsbaum schneidet am Ende etwas besser ab als die lineare Regression. Das Verhältnis von RMSE zu MAE bleibt über alle Modelle gleich, mit den verfügbaren Variablen ist die Vorhersagegenauigkeit damit weitgehend ausgeschöpft.\n\nAlle Projekte"
+  },
+  {
+    "objectID": "projekte/cash-holdings/index.html",
+    "href": "projekte/cash-holdings/index.html",
+    "title": "Prognose der Cash-Quote von US-Unternehmen",
+    "section": "",
+    "text": "Bericht (HTML, Englisch) Code auf GitHub"
+  },
+  {
+    "objectID": "projekte/cash-holdings/index.html#fragestellung",
+    "href": "projekte/cash-holdings/index.html#fragestellung",
+    "title": "Prognose der Cash-Quote von US-Unternehmen",
+    "section": "Fragestellung",
+    "text": "Fragestellung\nDas Projekt prüft, ob sich das Verhältnis von Kassenbestand zu Bilanzsumme eines Unternehmens aus den Abschlussdaten vorhersagen lässt, die es bei der US-Börsenaufsicht SEC einreicht."
+  },
+  {
+    "objectID": "projekte/cash-holdings/index.html#vorgehen",
+    "href": "projekte/cash-holdings/index.html#vorgehen",
+    "title": "Prognose der Cash-Quote von US-Unternehmen",
+    "section": "Vorgehen",
+    "text": "Vorgehen\nAus den SEC-Daten habe ich die Jahresabschlüsse 2023 von rund 2.900 Unternehmen aufbereitet und daraus zehn Kennzahlen gebildet, darunter Unternehmensgröße, Gesamtkapitalrendite, Verschuldung und F&E-Intensität. Extremwerte wurden an ökonomisch begründeten Grenzen gekappt.\nVerglichen habe ich OLS, Elastic Net, einen Entscheidungsbaum, Random Forest, Gradient Boosting und ein neuronales Netz, jeweils mit und ohne Hauptkomponentenanalyse. Die Modelle wurden mit wiederholter Kreuzvalidierung abgestimmt und auf zurückgehaltenen Testdaten bewertet."
+  },
+  {
+    "objectID": "projekte/cash-holdings/index.html#ergebnisse",
+    "href": "projekte/cash-holdings/index.html#ergebnisse",
+    "title": "Prognose der Cash-Quote von US-Unternehmen",
+    "section": "Ergebnisse",
+    "text": "Ergebnisse\nGradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&E-Intensität und Unternehmensgröße.\n\nAlle Projekte"
+  },
+  {
+    "objectID": "projekte/kapitalkosten-delignit/index.html",
+    "href": "projekte/kapitalkosten-delignit/index.html",
+    "title": "Kapitalkosten der Delignit AG",
+    "section": "",
+    "text": "Arbeit als PDF Code auf GitHub"
+  },
+  {
+    "objectID": "projekte/kapitalkosten-delignit/index.html#fragestellung",
+    "href": "projekte/kapitalkosten-delignit/index.html#fragestellung",
+    "title": "Kapitalkosten der Delignit AG",
+    "section": "Fragestellung",
+    "text": "Fragestellung\nDie Arbeit ermittelt die Kapitalkosten der Delignit AG zum Stichtag 01.01.2026. Weil die Aktie wenig gehandelt wird, lässt sich ihr Beta nicht direkt schätzen. Es wird deshalb über vergleichbare börsennotierte Unternehmen bestimmt."
+  },
+  {
+    "objectID": "projekte/kapitalkosten-delignit/index.html#vorgehen",
+    "href": "projekte/kapitalkosten-delignit/index.html#vorgehen",
+    "title": "Kapitalkosten der Delignit AG",
+    "section": "Vorgehen",
+    "text": "Vorgehen\nDer risikolose Zins basiert auf der 30-jährigen Zerobond-Rendite deutscher Bundeswertpapiere nach dem Svensson-Verfahren. Für das Beta habe ich sieben Vergleichsunternehmen geprüft, fünf davon über fünf Jahre gegen den DAX regressiert und das Ergebnis an die Kapitalstruktur der Delignit AG angepasst. Die Marktrisikoprämie ergibt sich aus der DAX-Rendite über 25 Jahre, die Fremdkapitalkosten aus einem synthetischen Rating. Eine Sensitivitätsanalyse zeigt, wie stark das Ergebnis von den Annahmen abhängt."
+  },
+  {
+    "objectID": "projekte/kapitalkosten-delignit/index.html#ergebnisse",
+    "href": "projekte/kapitalkosten-delignit/index.html#ergebnisse",
+    "title": "Kapitalkosten der Delignit AG",
+    "section": "Ergebnisse",
+    "text": "Ergebnisse\nDie Eigenkapitalkosten liegen bei 7,13 %, bei einem Beta von 0,764 und einer Marktrisikoprämie von 5,08 %. Die Fremdkapitalkosten betragen 3,65 %. Je nach Annahmen bewegen sich die Eigenkapitalkosten zwischen 6,37 % und 11,13 %, am stärksten wirken die Marktrisikoprämie und eine Size-Prämie für kleine Unternehmen.\n\nAlle Projekte"
+  },
+  {
+    "objectID": "lebenslauf.html",
+    "href": "lebenslauf.html",
+    "title": "Lebenslauf",
+    "section": "",
+    "text": "Als PDF herunterladen E-Mail schreiben"
+  },
+  {
+    "objectID": "lebenslauf.html#projekte",
+    "href": "lebenslauf.html#projekte",
+    "title": "Lebenslauf",
+    "section": "Projekte",
+    "text": "Projekte\n\n\nBachelorarbeit\n\n\nNaive Diversifizierung am deutschen Kapitalmarkt\nR · Quarto · Python (LSEG Workspace) · Note 1,3\nMonte-Carlo-Simulation mit 55 Mio. Portfolios in 22 rollierenden Fenstern (2000–2025), rekonstruierte CDAX-Zusammensetzung, Ausreißerbereinigung und Sensitivitätsanalyse.\n\n\n\n\nStudienprojekt\n\n\nPrognose der Cash-Quote von US-Unternehmen\nR · caret · glmnet · randomForest · gbm · nnet\nSEC-Bilanzdaten von rund 2.900 Unternehmen aufbereitet; sechs Modelle von OLS bis Gradient Boosting mit wiederholter Kreuzvalidierung verglichen.\n\n\n\n\nSeminararbeit\n\n\nKapitalkosten der Delignit AG\nR · tidyquant\nEigenkapitalkosten per CAPM mit Peer-Group-Beta (Blume-Anpassung, Un- und Relevering), Fremdkapitalkosten über synthetisches Rating, Sensitivitätsanalyse."
+  },
+  {
+    "objectID": "lebenslauf.html#ausbildung",
+    "href": "lebenslauf.html#ausbildung",
+    "title": "Lebenslauf",
+    "section": "Ausbildung",
+    "text": "Ausbildung\n\n\nseit 10/2026\n\n\nMaster of Science Finance\nTechnische Universität Chemnitz · voraussichtlicher Abschluss 09/2028\n\n\n\n\n10/2023 – 09/2026\n\n\nBachelor of Science Betriebswirtschaftslehre\nMartin-Luther-Universität Halle-Wittenberg\nGesamtnote gut (2,2) · Bachelorarbeit sehr gut (1,3)\nAusgewählte Module: Data Science I / II (1,7 / 1,0) · Statistik I / II (1,3 / 2,0) · Introductory Econometrics (2,3) · Marketing Perspectives and Applications (1,0) · International Economics (1,3) · Mikroökonomik II (1,0)\n\n\n\n\n08/2021 – 07/2023\n\n\nAllgemeine Hochschulreife (Abitur)\nGiebichenstein-Gymnasium, Halle (Saale)"
+  },
+  {
+    "objectID": "lebenslauf.html#praktische-erfahrung",
+    "href": "lebenslauf.html#praktische-erfahrung",
+    "title": "Lebenslauf",
+    "section": "Praktische Erfahrung",
+    "text": "Praktische Erfahrung\n\n\n08/2025 – 03/2026\n\n\nVerantwortlicher Lagermanagement\nHandelshaus Hansen (Connoisseur UG), Halle (Saale)\n\nEigenverantwortliche Übernahme des Lagermanagements als zentrale Ansprechperson für Bestand, Wareneingang und -ausgang sowie die Lagerabläufe\nPraktikum (02/2026): eigenständige Bestandserfassung für die steuerliche Inventur\n\n\n\n\n\n11/2021 – 03/2024\n\n\nSelbstständiger Onlinehändler\nEigenes Gewerbe, Halle (Saale)\n\nAufbau und Betrieb eines Onlinehandels parallel zu Abitur und Studium: Einkauf, Preisgestaltung, Kundenkommunikation und Versand"
+  },
+  {
+    "objectID": "lebenslauf.html#kenntnisse",
+    "href": "lebenslauf.html#kenntnisse",
+    "title": "Lebenslauf",
+    "section": "Kenntnisse",
+    "text": "Kenntnisse\n\n\nProgrammierung\n\n\nR und Python für Datenaufbereitung, Statistik, Simulation und Machine Learning\n\n\n\n\nMethoden\n\n\nComputational Economics · Monte-Carlo-Simulation · Ökonometrie · CAPM · Machine Learning (Elastic Net, Random Forest, Gradient Boosting, neuronale Netze)\n\n\n\n\nWerkzeuge\n\n\nQuarto · LaTeX · LSEG Workspace · Microsoft Office (Excel, Word, PowerPoint)\n\n\n\n\nSprachen\n\n\nDeutsch (Muttersprache) · Englisch (C1, IELTS Academic 7,5, Oktober 2025)\n\n\n\n\nFührerschein\n\n\nKlasse B"
+  },
+  {
+    "objectID": "projekte/partnerschaftsgewalt/index.html",
+    "href": "projekte/partnerschaftsgewalt/index.html",
+    "title": "Partnerschaftsgewalt in EU-Staaten",
+    "section": "",
+    "text": "Arbeit als PDF Code auf GitHub"
+  },
+  {
+    "objectID": "projekte/partnerschaftsgewalt/index.html#fragestellung",
+    "href": "projekte/partnerschaftsgewalt/index.html#fragestellung",
+    "title": "Partnerschaftsgewalt in EU-Staaten",
+    "section": "Fragestellung",
+    "text": "Fragestellung\nDie Arbeit vergleicht polizeilich erfasste Fälle von Partnerschaftsgewalt mit den Ergebnissen von Prävalenzumfragen. Sie fragt, in welchen EU-Staaten die Dunkelziffer vermutlich besonders hoch ist und woran das liegen könnte."
+  },
+  {
+    "objectID": "projekte/partnerschaftsgewalt/index.html#vorgehen",
+    "href": "projekte/partnerschaftsgewalt/index.html#vorgehen",
+    "title": "Partnerschaftsgewalt in EU-Staaten",
+    "section": "Vorgehen",
+    "text": "Vorgehen\nGrundlage sind polizeiliche Statistiken und Umfragedaten des European Institute for Gender Equality, Bevölkerungszahlen von Eurostat sowie Angaben zu Frauenhausplätzen und Hilfetelefonen aus den Länderberichten von WAVE. Die Daten habe ich in R zusammengeführt und auf Europakarten sowie in einem Streudiagramm gegenübergestellt."
+  },
+  {
+    "objectID": "projekte/partnerschaftsgewalt/index.html#ergebnisse",
+    "href": "projekte/partnerschaftsgewalt/index.html#ergebnisse",
+    "title": "Partnerschaftsgewalt in EU-Staaten",
+    "section": "Ergebnisse",
+    "text": "Ergebnisse\nDie polizeilichen Statistiken allein reichen nicht aus, um das Ausmaß abzubilden. Für eine hohe Dunkelziffer zeigen sich zwei Ursachen. In Ländern wie Finnland führt eine hohe Sensibilisierung dazu, dass Frauen Gewalt eher in anonymen Umfragen angeben. In Ländern wie Ungarn oder Tschechien deutet dagegen eine schwach ausgebaute Hilfeinfrastruktur auf staatliche Barrieren hin.\n\nAlle Projekte"
+  },
+  {
+    "objectID": "projekte/diversifizierung/index.html",
+    "href": "projekte/diversifizierung/index.html",
+    "title": "Naive Diversifizierung am deutschen Kapitalmarkt",
+    "section": "",
+    "text": "Arbeit als PDF Code auf GitHub"
+  },
+  {
+    "objectID": "projekte/diversifizierung/index.html#fragestellung",
+    "href": "projekte/diversifizierung/index.html#fragestellung",
+    "title": "Naive Diversifizierung am deutschen Kapitalmarkt",
+    "section": "Fragestellung",
+    "text": "Fragestellung\nDie Arbeit untersucht, wie viele zufällig ausgewählte, gleichgewichtete Aktien ein Anleger am deutschen Markt braucht, damit das Portfoliorisiko nur noch einen festgelegten Aufschlag von 20 %, 10 % oder 5 % über dem erreichbaren Minimum liegt. Außerdem geht es darum, wie stark das Risiko einzelner Portfolios um diesen Erwartungswert streut."
+  },
+  {
+    "objectID": "projekte/diversifizierung/index.html#vorgehen",
+    "href": "projekte/diversifizierung/index.html#vorgehen",
+    "title": "Naive Diversifizierung am deutschen Kapitalmarkt",
+    "section": "Vorgehen",
+    "text": "Vorgehen\nGrundlage sind alle Titel, die zum jeweiligen Stichtag im CDAX enthalten waren. Die historische Indexzusammensetzung habe ich aus dem Protokoll der Ein- und Austritte rekonstruiert. Die Monatsrenditen von 2000 bis 2025 stammen aus LSEG Workspace und wurden mit Python abgerufen.\nAls Referenz dient die analytische Lösung nach Elton und Gruber (1977). Eine Monte-Carlo-Simulation mit 10.000 Ziehungen je Fenster und Portfoliogröße ergänzt sie um die Streuung einzelner Portfolios, insgesamt in 22 rollierenden Fünfjahresfenstern. In einer Sensitivitätsanalyse habe ich unter anderem verschiedene Kappungsgrenzen für Extremrenditen geprüft. Die Auswertung ist in R und Quarto umgesetzt."
+  },
+  {
+    "objectID": "projekte/diversifizierung/index.html#ergebnisse",
+    "href": "projekte/diversifizierung/index.html#ergebnisse",
+    "title": "Naive Diversifizierung am deutschen Kapitalmarkt",
+    "section": "Ergebnisse",
+    "text": "Ergebnisse\nIm Median sind 56 Titel für einen Aufschlag von 20 % und 164 Titel für 5 % nötig, deutlich mehr als in vergleichbaren Studien zum US-Markt. Der Hauptgrund ist ein niedriges Verhältnis von durchschnittlicher Kovarianz zu durchschnittlicher Varianz im CDAX. Betrachtet man das Risiko einzelner Portfolios, steigt die nötige Titelanzahl weiter. Eine allgemeingültige Zahl lässt sich daraus nicht ableiten.\n\nAlle Projekte"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Franz Körner",
+    "section": "",
+    "text": "Masterstudent Finance an der TU Chemnitz. Hier stelle ich Projekte aus\n      meinem Studium vor.\n    \n    \n      Projekte\n      Lebenslauf"
+  },
+  {
+    "objectID": "index.html#projekte",
+    "href": "index.html#projekte",
+    "title": "Franz Körner",
+    "section": "Projekte",
+    "text": "Projekte\n\n  \n    Naive Diversifizierung am deutschen Kapitalmarkt\n    Bachelorarbeit, 2026\n  \n  \n    Prognose der Cash-Quote von US-Unternehmen\n    Studienprojekt, 2026\n  \n  \n    Kapitalkosten der Delignit AG\n    Seminararbeit, 2026\n  \n\nAlle Projekte"
+  },
+  {
+    "objectID": "index.html#über-mich",
+    "href": "index.html#über-mich",
+    "title": "Franz Körner",
+    "section": "Über mich",
+    "text": "Über mich\nSeit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto.\nNeben dem Studium suche ich eine Werkstudentenstelle im Bereich Finance oder Datenanalyse."
+  },
+  {
+    "objectID": "index.html#kontakt",
+    "href": "index.html#kontakt",
+    "title": "Franz Körner",
+    "section": "Kontakt",
+    "text": "Kontakt\ncontact@franzkoerner.com"
+  }
+]

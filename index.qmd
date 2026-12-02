@@ -1,0 +1,54 @@
+---
+pagetitle: "Franz Körner"
+description: "Masterstudent Finance an der TU Chemnitz."
+---
+
+```{=html}
+<section class="hero">
+  <div class="hero-text">
+    <h1 class="hero-title">Franz Körner</h1>
+    <p class="hero-lead">
+      Masterstudent Finance an der TU Chemnitz. Hier stelle ich Projekte aus
+      meinem Studium vor.
+    </p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="projekte.html">Projekte</a>
+      <a class="btn btn-outline-dark" href="lebenslauf.html">Lebenslauf</a>
+    </div>
+  </div>
+  <div class="hero-bild">
+    <img src="bilder/portrait.jpg" alt="Franz Körner">
+  </div>
+</section>
+```
+
+## Projekte
+
+```{=html}
+<div class="projekt-liste kompakt">
+  <a class="projekt" href="projekte/diversifizierung/index.html">
+    <div class="projekt-titel">Naive Diversifizierung am deutschen Kapitalmarkt</div>
+    <p class="projekt-meta">Bachelorarbeit, 2026</p>
+  </a>
+  <a class="projekt" href="projekte/cash-holdings/index.html">
+    <div class="projekt-titel">Prognose der Cash-Quote von US-Unternehmen</div>
+    <p class="projekt-meta">Studienprojekt, 2026</p>
+  </a>
+  <a class="projekt" href="projekte/kapitalkosten-delignit/index.html">
+    <div class="projekt-titel">Kapitalkosten der Delignit AG</div>
+    <p class="projekt-meta">Seminararbeit, 2026</p>
+  </a>
+</div>
+```
+
+[Alle Projekte](projekte.qmd){.alle-projekte}
+
+## Über mich
+
+Seit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto.
+
+Neben dem Studium suche ich eine Werkstudentenstelle im Bereich Finance oder Datenanalyse.
+
+## Kontakt
+
+[contact@franzkoerner.com](mailto:contact@franzkoerner.com){.kontakt-mail}

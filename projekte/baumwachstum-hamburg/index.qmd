@@ -1,0 +1,26 @@
+---
+title: "Wachstum von Straßenbäumen in Hamburg"
+subtitle: "Studienprojekt, Bericht auf Englisch"
+description: "Regressionsmodelle zum Einfluss von Bodenversiegelung, Verkehr und Grundwasser auf das Wachstum von Straßenbäumen in Hamburg."
+---
+
+::: {.projekt-links}
+[Arbeit als PDF](../../berichte/tree-growth-hamburg.pdf){.btn .btn-primary}
+[Code auf GitHub](https://github.com/franzkoerner/tree-growth-hamburg){.btn .btn-outline-dark}
+:::
+
+## Fragestellung
+
+Das Projekt untersucht, ob sich das Wachstum von Hamburger Straßenbäumen aus Umweltfaktoren wie Bodenversiegelung, Verkehrsaufkommen und Grundwasserabstand vorhersagen lässt.
+
+## Vorgehen
+
+Grundlage ist das Straßenbaumkataster aus dem Hamburger Transparenzportal. Die Umweltdaten habe ich über räumliche Verknüpfungen jedem Baum zugeordnet. Als Zielgröße dient die durchschnittliche jährliche Zunahme des Stammumfangs von Bäumen, die seit mindestens 15 Jahren stehen. Modelliert habe ich mit linearer Regression und Regressionsbäumen.
+
+## Ergebnisse
+
+Die Baumgattung als zusätzliche Variable und eine logarithmische Transformation der Standzeit haben die erklärte Varianz mehr als verdoppelt. Der Regressionsbaum schneidet am Ende etwas besser ab als die lineare Regression. Das Verhältnis von RMSE zu MAE bleibt über alle Modelle gleich, mit den verfügbaren Variablen ist die Vorhersagegenauigkeit damit weitgehend ausgeschöpft.
+
+::: {.zurueck}
+[Alle Projekte](../../projekte.qmd)
+:::

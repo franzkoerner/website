@@ -1,0 +1,339 @@
+/*-- scss:defaults --*/
+
+$tangerine: #FF4632;
+$black:     #191414;
+$grau:      #6E6767;
+$linie:     #ECE8E7;
+
+$body-bg:    #FFFFFF;
+$body-color: $black;
+$primary:    $tangerine;
+$dark:       $black;
+$link-color: $black;
+
+$font-family-sans-serif: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-size-root: 17px;
+$font-weight-base: 400;
+$font-weight-bold: 600;
+$headings-font-weight: 600;
+$line-height-base: 1.6;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $black;
+$navbar-hl: $tangerine;
+$footer-bg: #FFFFFF;
+$footer-fg: $grau;
+
+/*-- scss:rules --*/
+
+a {
+  text-decoration-color: $tangerine;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: $tangerine;
+  }
+}
+
+.navbar {
+  border-bottom: 1px solid $linie;
+}
+
+.navbar-title {
+  font-weight: 700;
+}
+
+#quarto-document-content h2 {
+  font-size: .8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: $grau;
+  border-bottom: none;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  border-radius: 4px;
+  padding: .55rem 1.2rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.btn-primary {
+  --bs-btn-color: #{$black};
+  --bs-btn-bg: #{$tangerine};
+  --bs-btn-border-color: #{$tangerine};
+  --bs-btn-hover-color: #FFFFFF;
+  --bs-btn-hover-bg: #{$black};
+  --bs-btn-hover-border-color: #{$black};
+  --bs-btn-active-color: #FFFFFF;
+  --bs-btn-active-bg: #{$black};
+  --bs-btn-active-border-color: #{$black};
+  color: $black;
+  background-color: $tangerine;
+  border-color: $tangerine;
+
+  &:hover {
+    color: #FFFFFF;
+    background-color: $black;
+    border-color: $black;
+  }
+}
+
+.btn-outline-dark {
+  --bs-btn-color: #{$black};
+  --bs-btn-border-color: #{$black};
+  --bs-btn-hover-color: #FFFFFF;
+  --bs-btn-hover-bg: #{$black};
+  --bs-btn-hover-border-color: #{$black};
+  color: $black;
+  border-color: $black;
+
+  &:hover {
+    color: #FFFFFF;
+    background-color: $black;
+  }
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+  padding: 3rem 0 1.5rem;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+  margin: 0 0 1.2rem;
+}
+
+.hero-lead {
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: #3D3636;
+  max-width: 32rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem;
+  margin-top: 1.7rem;
+}
+
+.hero-bild {
+  position: relative;
+  margin: 0 1.2rem 1.2rem 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 1.2rem -1.2rem -1.2rem 1.2rem;
+    background: $tangerine;
+    border-radius: 4px;
+  }
+
+  img {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+    padding-top: 1.5rem;
+  }
+
+  .hero-bild {
+    order: -1;
+    max-width: 300px;
+  }
+}
+
+.kontakt-mail {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.projekt-liste {
+  border-top: 1px solid $black;
+  margin-top: 1rem;
+}
+
+.projekt {
+  display: block;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid $linie;
+  color: $black;
+  text-decoration: none;
+
+  &:hover {
+    color: $black;
+
+    .projekt-titel {
+      color: $tangerine;
+    }
+  }
+}
+
+.projekt-titel {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.projekt-meta {
+  margin: .3rem 0 .5rem;
+  font-size: .9rem;
+  color: $grau;
+}
+
+.projekt-text {
+  margin: 0;
+  max-width: 40rem;
+  color: #3D3636;
+}
+
+.kompakt .projekt {
+  padding: 1rem 0;
+}
+
+.kompakt .projekt-titel {
+  font-size: 1.15rem;
+}
+
+.kompakt .projekt-meta {
+  margin-bottom: 0;
+}
+
+.alle-projekte {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.quarto-title .title {
+  font-size: clamp(1.9rem, 4.4vw, 2.7rem);
+  font-weight: 700;
+  letter-spacing: -.015em;
+  line-height: 1.15;
+}
+
+.quarto-title .subtitle {
+  color: $grau;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.projekt-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem;
+  margin: .6rem 0 1rem;
+
+  p {
+    display: contents;
+  }
+}
+
+.zurueck {
+  margin-top: 3rem;
+
+  a {
+    color: $grau;
+  }
+}
+
+.cv-eintrag {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 1.2rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid $linie;
+}
+
+h2 + .cv-eintrag {
+  border-top: 1px solid $black;
+}
+
+.cv-zeit {
+  color: $grau;
+  font-size: .92rem;
+  padding-top: .12rem;
+  font-variant-numeric: tabular-nums;
+
+  p {
+    margin: 0;
+  }
+}
+
+.cv-inhalt {
+  p {
+    margin: 0 0 .45rem;
+  }
+
+  p:last-child,
+  ul:last-child {
+    margin-bottom: 0;
+  }
+
+  ul {
+    padding-left: 1.1rem;
+    margin: .35rem 0 0;
+  }
+
+  li {
+    margin-bottom: .2rem;
+  }
+
+  strong a {
+    color: $black;
+  }
+}
+
+.cv-ort {
+  color: $grau;
+}
+
+.cv-klein {
+  display: block;
+  font-size: .88rem;
+  color: $grau;
+}
+
+@media (max-width: 575.98px) {
+  .cv-eintrag {
+    grid-template-columns: 1fr;
+    gap: .2rem;
+  }
+}
+
+@media print {
+  .navbar,
+  .nav-footer,
+  .projekt-links,
+  .zurueck {
+    display: none !important;
+  }
+
+  .cv-eintrag {
+    break-inside: avoid;
+  }
+}
+
+.nav-footer {
+  border-top: 1px solid $linie;
+  font-size: .85rem;
+}

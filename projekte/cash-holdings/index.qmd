@@ -1,0 +1,28 @@
+---
+title: "Prognose der Cash-Quote von US-Unternehmen"
+subtitle: "Studienprojekt an der Martin-Luther-Universität Halle-Wittenberg, 2026"
+description: "Vergleich von sechs Modellen, die den Kassenbestand von US-Unternehmen aus ihren SEC-Bilanzdaten vorhersagen."
+---
+
+::: {.projekt-links}
+[Bericht (HTML, Englisch)](../../berichte/cash-holdings.html){.btn .btn-primary}
+[Code auf GitHub](https://github.com/franzkoerner/cash-holdings-prediction){.btn .btn-outline-dark}
+:::
+
+## Fragestellung
+
+Das Projekt prüft, ob sich das Verhältnis von Kassenbestand zu Bilanzsumme eines Unternehmens aus den Abschlussdaten vorhersagen lässt, die es bei der US-Börsenaufsicht SEC einreicht.
+
+## Vorgehen
+
+Aus den SEC-Daten habe ich die Jahresabschlüsse 2023 von rund 2.900 Unternehmen aufbereitet und daraus zehn Kennzahlen gebildet, darunter Unternehmensgröße, Gesamtkapitalrendite, Verschuldung und F&E-Intensität. Extremwerte wurden an ökonomisch begründeten Grenzen gekappt.
+
+Verglichen habe ich OLS, Elastic Net, einen Entscheidungsbaum, Random Forest, Gradient Boosting und ein neuronales Netz, jeweils mit und ohne Hauptkomponentenanalyse. Die Modelle wurden mit wiederholter Kreuzvalidierung abgestimmt und auf zurückgehaltenen Testdaten bewertet.
+
+## Ergebnisse
+
+Gradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&E-Intensität und Unternehmensgröße.
+
+::: {.zurueck}
+[Alle Projekte](../../projekte.qmd)
+:::

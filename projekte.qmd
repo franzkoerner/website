@@ -1,0 +1,49 @@
+---
+title: "Projekte"
+---
+
+```{=html}
+<div class="projekt-liste">
+  <a class="projekt" href="projekte/diversifizierung/index.html">
+    <div class="projekt-titel">Naive Diversifizierung am deutschen Kapitalmarkt</div>
+    <p class="projekt-meta">Bachelorarbeit, 2026</p>
+    <p class="projekt-text">
+      Monte-Carlo-Simulation zur Frage, wie viele Aktien ein Anleger am deutschen
+      Markt für eine ausreichende Streuung braucht. Grundlage sind CDAX-Daten von
+      2000 bis 2025.
+    </p>
+  </a>
+  <a class="projekt" href="projekte/cash-holdings/index.html">
+    <div class="projekt-titel">Prognose der Cash-Quote von US-Unternehmen</div>
+    <p class="projekt-meta">Studienprojekt, 2026</p>
+    <p class="projekt-text">
+      Vergleich von sechs Modellen von OLS bis Gradient Boosting, die den
+      Kassenbestand von rund 2.900 US-Unternehmen aus ihren SEC-Bilanzdaten
+      vorhersagen.
+    </p>
+  </a>
+  <a class="projekt" href="projekte/kapitalkosten-delignit/index.html">
+    <div class="projekt-titel">Kapitalkosten der Delignit AG</div>
+    <p class="projekt-meta">Seminararbeit, 2026</p>
+    <p class="projekt-text">
+      Eigen- und Fremdkapitalkosten eines wenig gehandelten Nebenwerts, ermittelt
+      mit dem CAPM und einer Vergleichsgruppe börsennotierter Unternehmen.
+    </p>
+  </a>
+</div>
+```
+
+## Weitere Projekte
+
+```{=html}
+<div class="projekt-liste kompakt">
+  <a class="projekt" href="projekte/partnerschaftsgewalt/index.html">
+    <div class="projekt-titel">Partnerschaftsgewalt in EU-Staaten</div>
+    <p class="projekt-meta">Studienprojekt, 2026</p>
+  </a>
+  <a class="projekt" href="projekte/baumwachstum-hamburg/index.html">
+    <div class="projekt-titel">Wachstum von Straßenbäumen in Hamburg</div>
+    <p class="projekt-meta">Studienprojekt</p>
+  </a>
+</div>
+```

@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "berichte/*.html"
+    - "berichte/*.pdf"
+    - "lebenslauf.pdf"
+    - "bilder/*"
+    - "fonts/*"
+
+lang: de
+
+website:
+  title: "Franz Körner"
+  description: "Masterstudent Finance an der TU Chemnitz."
+  site-url: "https://franzkoerner.com"
+  favicon: bilder/favicon.png
+  image: bilder/portrait.jpg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    right:
+      - text: "Projekte"
+        href: projekte.qmd
+      - text: "Lebenslauf"
+        href: lebenslauf.qmd
+      - icon: github
+        href: https://github.com/franzkoerner
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:contact@franzkoerner.com
+        aria-label: E-Mail
+  page-footer:
+    left: "© 2026 Franz Körner"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    css: fonts.css
+    toc: false
+    link-external-newwindow: true
+    grid:
+      body-width: 960px

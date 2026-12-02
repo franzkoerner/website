@@ -1,0 +1,156 @@
+---
+title: "Lebenslauf"
+---
+
+::: {.projekt-links}
+[Als PDF herunterladen](lebenslauf.pdf){.btn .btn-primary download="Lebenslauf_Franz_Koerner.pdf"}
+[E-Mail schreiben](mailto:contact@franzkoerner.com){.btn .btn-outline-dark}
+:::
+
+## Projekte
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Bachelorarbeit
+:::
+::: {.cv-inhalt}
+**[Naive Diversifizierung am deutschen Kapitalmarkt](projekte/diversifizierung/index.qmd)**\
+[R · Quarto · Python (LSEG Workspace) · Note 1,3]{.cv-ort}
+
+Monte-Carlo-Simulation mit 55 Mio. Portfolios in 22 rollierenden Fenstern (2000–2025), rekonstruierte CDAX-Zusammensetzung, Ausreißerbereinigung und Sensitivitätsanalyse.
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Studienprojekt
+:::
+::: {.cv-inhalt}
+**[Prognose der Cash-Quote von US-Unternehmen](projekte/cash-holdings/index.qmd)**\
+[R · caret · glmnet · randomForest · gbm · nnet]{.cv-ort}
+
+SEC-Bilanzdaten von rund 2.900 Unternehmen aufbereitet; sechs Modelle von OLS bis Gradient Boosting mit wiederholter Kreuzvalidierung verglichen.
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Seminararbeit
+:::
+::: {.cv-inhalt}
+**[Kapitalkosten der Delignit AG](projekte/kapitalkosten-delignit/index.qmd)**\
+[R · tidyquant]{.cv-ort}
+
+Eigenkapitalkosten per CAPM mit Peer-Group-Beta (Blume-Anpassung, Un- und Relevering), Fremdkapitalkosten über synthetisches Rating, Sensitivitätsanalyse.
+:::
+::::
+
+## Ausbildung
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+seit 10/2026
+:::
+::: {.cv-inhalt}
+**Master of Science Finance**\
+[Technische Universität Chemnitz · voraussichtlicher Abschluss 09/2028]{.cv-ort}
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+10/2023 – 09/2026
+:::
+::: {.cv-inhalt}
+**Bachelor of Science Betriebswirtschaftslehre**\
+[Martin-Luther-Universität Halle-Wittenberg]{.cv-ort}
+
+Gesamtnote gut (2,2) · Bachelorarbeit sehr gut (1,3)
+
+[Ausgewählte Module: Data Science I / II (1,7 / 1,0) · Statistik I / II (1,3 / 2,0) · Introductory Econometrics (2,3) · Marketing Perspectives and Applications (1,0) · International Economics (1,3) · Mikroökonomik II (1,0)]{.cv-klein}
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+08/2021 – 07/2023
+:::
+::: {.cv-inhalt}
+**Allgemeine Hochschulreife (Abitur)**\
+[Giebichenstein-Gymnasium, Halle (Saale)]{.cv-ort}
+:::
+::::
+
+## Praktische Erfahrung
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+08/2025 – 03/2026
+:::
+::: {.cv-inhalt}
+**Verantwortlicher Lagermanagement**\
+[Handelshaus Hansen (Connoisseur UG), Halle (Saale)]{.cv-ort}
+
+- Eigenverantwortliche Übernahme des Lagermanagements als zentrale Ansprechperson für Bestand, Wareneingang und -ausgang sowie die Lagerabläufe
+- Praktikum (02/2026): eigenständige Bestandserfassung für die steuerliche Inventur
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+11/2021 – 03/2024
+:::
+::: {.cv-inhalt}
+**Selbstständiger Onlinehändler**\
+[Eigenes Gewerbe, Halle (Saale)]{.cv-ort}
+
+- Aufbau und Betrieb eines Onlinehandels parallel zu Abitur und Studium: Einkauf, Preisgestaltung, Kundenkommunikation und Versand
+:::
+::::
+
+## Kenntnisse
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Programmierung
+:::
+::: {.cv-inhalt}
+**R** und **Python** für Datenaufbereitung, Statistik, Simulation und Machine Learning
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Methoden
+:::
+::: {.cv-inhalt}
+Computational Economics · Monte-Carlo-Simulation · Ökonometrie · CAPM · Machine Learning (Elastic Net, Random Forest, Gradient Boosting, neuronale Netze)
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Werkzeuge
+:::
+::: {.cv-inhalt}
+Quarto · LaTeX · LSEG Workspace · Microsoft Office (Excel, Word, PowerPoint)
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Sprachen
+:::
+::: {.cv-inhalt}
+Deutsch (Muttersprache) · Englisch (C1, IELTS Academic 7,5, Oktober 2025)
+:::
+::::
+
+:::: {.cv-eintrag}
+::: {.cv-zeit}
+Führerschein
+:::
+::: {.cv-inhalt}
+Klasse B
+:::
+::::
