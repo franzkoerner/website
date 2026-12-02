@@ -39,7 +39,7 @@
     "href": "projekte/baumwachstum-hamburg/index.html#ergebnisse",
     "title": "Wachstum von Straßenbäumen in Hamburg",
     "section": "Ergebnisse",
-    "text": "Ergebnisse\nDie Baumgattung als zusätzliche Variable und eine logarithmische Transformation der Standzeit haben die erklärte Varianz mehr als verdoppelt. Der Regressionsbaum schneidet am Ende etwas besser ab als die lineare Regression. Das Verhältnis von RMSE zu MAE bleibt über alle Modelle gleich, mit den verfügbaren Variablen ist die Vorhersagegenauigkeit damit weitgehend ausgeschöpft.\n\nAlle Projekte"
+    "text": "Ergebnisse\nDie Baumgattung als zusätzliche Variable und eine logarithmische Transformation der Standzeit haben die erklärte Varianz mehr als verdoppelt. Der Regressionsbaum schneidet am Ende etwas besser ab als die lineare Regression. Das Verhältnis von RMSE zu MAE bleibt über alle Modelle gleich, mit den verfügbaren Variablen ist die Vorhersagegenauigkeit damit weitgehend ausgeschöpft.\n\n\n\nDurchschnittliches Wachstum der Straßenbäume je Stadtteil. Grau: Hafengebiet ohne Daten.\n\n\n\n\n\nVerteilung der Wachstumsraten der zehn häufigsten Gattungen, sortiert nach Wachstumsrate.\n\n\n\nAlle Projekte"
   },
   {
     "objectID": "projekte/cash-holdings/index.html",
@@ -67,7 +67,7 @@
     "href": "projekte/cash-holdings/index.html#ergebnisse",
     "title": "Prognose der Cash-Quote von US-Unternehmen",
     "section": "Ergebnisse",
-    "text": "Ergebnisse\nGradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&E-Intensität und Unternehmensgröße.\n\nAlle Projekte"
+    "text": "Ergebnisse\nGradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&E-Intensität und Unternehmensgröße.\n\n\n\nKreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse.\n\n\n\n\n\nVariablenwichtigkeit im Random Forest.\n\n\n\nAlle Projekte"
   },
   {
     "objectID": "projekte/kapitalkosten-delignit/index.html",
@@ -95,7 +95,7 @@
     "href": "projekte/kapitalkosten-delignit/index.html#ergebnisse",
     "title": "Kapitalkosten der Delignit AG",
     "section": "Ergebnisse",
-    "text": "Ergebnisse\nDie Eigenkapitalkosten liegen bei 7,13 %, bei einem Beta von 0,764 und einer Marktrisikoprämie von 5,08 %. Die Fremdkapitalkosten betragen 3,65 %. Je nach Annahmen bewegen sich die Eigenkapitalkosten zwischen 6,37 % und 11,13 %, am stärksten wirken die Marktrisikoprämie und eine Size-Prämie für kleine Unternehmen.\n\nAlle Projekte"
+    "text": "Ergebnisse\nDie Eigenkapitalkosten liegen bei 7,13 %, bei einem Beta von 0,764 und einer Marktrisikoprämie von 5,08 %. Die Fremdkapitalkosten betragen 3,65 %. Je nach Annahmen bewegen sich die Eigenkapitalkosten zwischen 6,37 % und 11,13 %, am stärksten wirken die Marktrisikoprämie und eine Size-Prämie für kleine Unternehmen.\n\n\n\nRegressionen der Vergleichsgruppe gegen den DAX. Delignit AG (rot) als Zielunternehmen hervorgehoben.\n\n\n\n\n\nEigenkapitalkosten nach Marktrisikoprämie und Beta-Szenario. Basiswert umrandet.\n\n\n\nAlle Projekte"
   },
   {
     "objectID": "lebenslauf.html",
@@ -158,7 +158,7 @@
     "href": "projekte/partnerschaftsgewalt/index.html#ergebnisse",
     "title": "Partnerschaftsgewalt in EU-Staaten",
     "section": "Ergebnisse",
-    "text": "Ergebnisse\nDie polizeilichen Statistiken allein reichen nicht aus, um das Ausmaß abzubilden. Für eine hohe Dunkelziffer zeigen sich zwei Ursachen. In Ländern wie Finnland führt eine hohe Sensibilisierung dazu, dass Frauen Gewalt eher in anonymen Umfragen angeben. In Ländern wie Ungarn oder Tschechien deutet dagegen eine schwach ausgebaute Hilfeinfrastruktur auf staatliche Barrieren hin.\n\nAlle Projekte"
+    "text": "Ergebnisse\nDie polizeilichen Statistiken allein reichen nicht aus, um das Ausmaß abzubilden. Für eine hohe Dunkelziffer zeigen sich zwei Ursachen. In Ländern wie Finnland führt eine hohe Sensibilisierung dazu, dass Frauen Gewalt eher in anonymen Umfragen angeben. In Ländern wie Ungarn oder Tschechien deutet dagegen eine schwach ausgebaute Hilfeinfrastruktur auf staatliche Barrieren hin.\n\n\n\nAnteil der Frauen, die nach der Prävalenzumfrage in ihrem Leben intime Partnerschaftsgewalt erlebt haben.\n\n\n\n\n\nZusammenführung von Hell- und Dunkelfeld intimer Partnerschaftsgewalt unter Berücksichtigung der Hilfeinfrastruktur.\n\n\n\nAlle Projekte"
   },
   {
     "objectID": "projekte/diversifizierung/index.html",
@@ -186,14 +186,14 @@
     "href": "projekte/diversifizierung/index.html#ergebnisse",
     "title": "Naive Diversifizierung am deutschen Kapitalmarkt",
     "section": "Ergebnisse",
-    "text": "Ergebnisse\nIm Median sind 56 Titel für einen Aufschlag von 20 % und 164 Titel für 5 % nötig, deutlich mehr als in vergleichbaren Studien zum US-Markt. Der Hauptgrund ist ein niedriges Verhältnis von durchschnittlicher Kovarianz zu durchschnittlicher Varianz im CDAX. Betrachtet man das Risiko einzelner Portfolios, steigt die nötige Titelanzahl weiter. Eine allgemeingültige Zahl lässt sich daraus nicht ableiten.\n\nAlle Projekte"
+    "text": "Ergebnisse\nIm Median sind 56 Titel für einen Aufschlag von 20 % und 164 Titel für 5 % nötig, deutlich mehr als in vergleichbaren Studien zum US-Markt. Der Hauptgrund ist ein niedriges Verhältnis von durchschnittlicher Kovarianz zu durchschnittlicher Varianz im CDAX. Betrachtet man das Risiko einzelner Portfolios, steigt die nötige Titelanzahl weiter. Eine allgemeingültige Zahl lässt sich daraus nicht ableiten.\n\n\n\nAufschlag über dem erreichbaren Sockel nach Portfoliogröße, je rollierendem Fenster.\n\n\n\n\n\nRelativer Abstand der Quantile zum Erwartungswert nach Portfoliogröße (Median über alle Fenster).\n\n\n\nAlle Projekte"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Franz Körner",
     "section": "",
-    "text": "Masterstudent Finance an der TU Chemnitz. Hier stelle ich Projekte aus\n      meinem Studium vor.\n    \n    \n      Projekte\n      Lebenslauf"
+    "text": "Ein Masterstudent Finance an der TU Chemnitz, der sich für Datenanalyse mit R und Python in diversen Kontexten interessiert.\n    \n    \n      Projekte\n      Lebenslauf"
   },
   {
     "objectID": "index.html#projekte",
@@ -207,7 +207,7 @@
     "href": "index.html#über-mich",
     "title": "Franz Körner",
     "section": "Über mich",
-    "text": "Über mich\nSeit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto.\nNeben dem Studium suche ich eine Werkstudentenstelle im Bereich Finance oder Datenanalyse."
+    "text": "Über mich\nSeit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto. Ich interessiere mich für alles, bei dem ich hinter die Kulissen von Prozessen blicken kann, um zu verstehen wie etwas funktioniert."
   },
   {
     "objectID": "index.html#kontakt",

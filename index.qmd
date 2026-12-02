@@ -8,8 +8,7 @@ description: "Masterstudent Finance an der TU Chemnitz."
   <div class="hero-text">
     <h1 class="hero-title">Franz Körner</h1>
     <p class="hero-lead">
-      Masterstudent Finance an der TU Chemnitz. Hier stelle ich Projekte aus
-      meinem Studium vor.
+      Ein Masterstudent Finance an der TU Chemnitz, der sich für Datenanalyse mit R und Python in diversen Kontexten interessiert.
     </p>
     <div class="hero-buttons">
       <a class="btn btn-primary" href="projekte.html">Projekte</a>
@@ -45,9 +44,7 @@ description: "Masterstudent Finance an der TU Chemnitz."
 
 ## Über mich
 
-Seit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto.
-
-Neben dem Studium suche ich eine Werkstudentenstelle im Bereich Finance oder Datenanalyse.
+Seit Oktober 2026 studiere ich Finance an der Technischen Universität Chemnitz. Davor habe ich meinen Bachelor in Betriebswirtschaftslehre an der Martin-Luther-Universität Halle-Wittenberg abgeschlossen. In meiner Bachelorarbeit habe ich untersucht, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht. Für meine Auswertungen nutze ich vor allem R, Python und Quarto. Ich interessiere mich für alles, bei dem ich hinter die Kulissen von Prozessen blicken kann, um zu verstehen wie etwas funktioniert.
 
 ## Kontakt
 

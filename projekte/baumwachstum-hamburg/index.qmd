@@ -2,6 +2,7 @@
 title: "Wachstum von Straßenbäumen in Hamburg"
 subtitle: "Studienprojekt, Bericht auf Englisch"
 description: "Regressionsmodelle zum Einfluss von Bodenversiegelung, Verkehr und Grundwasser auf das Wachstum von Straßenbäumen in Hamburg."
+lightbox: true
 ---
 
 ::: {.projekt-links}
@@ -20,6 +21,10 @@ Grundlage ist das Straßenbaumkataster aus dem Hamburger Transparenzportal. Die 
 ## Ergebnisse
 
 Die Baumgattung als zusätzliche Variable und eine logarithmische Transformation der Standzeit haben die erklärte Varianz mehr als verdoppelt. Der Regressionsbaum schneidet am Ende etwas besser ab als die lineare Regression. Das Verhältnis von RMSE zu MAE bleibt über alle Modelle gleich, mit den verfügbaren Variablen ist die Vorhersagegenauigkeit damit weitgehend ausgeschöpft.
+
+![Durchschnittliches Wachstum der Straßenbäume je Stadtteil. Grau: Hafengebiet ohne Daten.](wachstum-stadtteile.png)
+
+![Verteilung der Wachstumsraten der zehn häufigsten Gattungen, sortiert nach Wachstumsrate.](wachstum-gattungen.png)
 
 ::: {.zurueck}
 [Alle Projekte](../../projekte.qmd)

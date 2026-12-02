@@ -2,6 +2,7 @@
 title: "Kapitalkosten der Delignit AG"
 subtitle: "Seminararbeit an der Martin-Luther-Universität Halle-Wittenberg, 2026"
 description: "Eigen- und Fremdkapitalkosten der Delignit AG, ermittelt mit dem CAPM und einer Vergleichsgruppe."
+lightbox: true
 ---
 
 ::: {.projekt-links}
@@ -20,6 +21,10 @@ Der risikolose Zins basiert auf der 30-jährigen Zerobond-Rendite deutscher Bund
 ## Ergebnisse
 
 Die Eigenkapitalkosten liegen bei 7,13 %, bei einem Beta von 0,764 und einer Marktrisikoprämie von 5,08 %. Die Fremdkapitalkosten betragen 3,65 %. Je nach Annahmen bewegen sich die Eigenkapitalkosten zwischen 6,37 % und 11,13 %, am stärksten wirken die Marktrisikoprämie und eine Size-Prämie für kleine Unternehmen.
+
+![Regressionen der Vergleichsgruppe gegen den DAX. Delignit AG (rot) als Zielunternehmen hervorgehoben.](regressionen-vergleichsgruppe.png)
+
+![Eigenkapitalkosten nach Marktrisikoprämie und Beta-Szenario. Basiswert umrandet.](matrix-eigenkapitalkosten.png)
 
 ::: {.zurueck}
 [Alle Projekte](../../projekte.qmd)

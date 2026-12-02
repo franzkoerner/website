@@ -2,6 +2,7 @@
 title: "Naive Diversifizierung am deutschen Kapitalmarkt"
 subtitle: "Bachelorarbeit an der Martin-Luther-Universität Halle-Wittenberg, 2026 (Note 1,3)"
 description: "Monte-Carlo-Simulation zur Frage, wie viele Aktien ein Anleger am deutschen Markt für eine ausreichende Streuung braucht."
+lightbox: true
 ---
 
 ::: {.projekt-links}
@@ -22,6 +23,10 @@ Als Referenz dient die analytische Lösung nach Elton und Gruber (1977). Eine Mo
 ## Ergebnisse
 
 Im Median sind 56 Titel für einen Aufschlag von 20 % und 164 Titel für 5 % nötig, deutlich mehr als in vergleichbaren Studien zum US-Markt. Der Hauptgrund ist ein niedriges Verhältnis von durchschnittlicher Kovarianz zu durchschnittlicher Varianz im CDAX. Betrachtet man das Risiko einzelner Portfolios, steigt die nötige Titelanzahl weiter. Eine allgemeingültige Zahl lässt sich daraus nicht ableiten.
+
+![Aufschlag über dem erreichbaren Sockel nach Portfoliogröße, je rollierendem Fenster.](aufschlag-portfoliogroesse.png)
+
+![Relativer Abstand der Quantile zum Erwartungswert nach Portfoliogröße (Median über alle Fenster).](quantile-portfoliogroesse.png)
 
 ::: {.zurueck}
 [Alle Projekte](../../projekte.qmd)

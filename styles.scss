@@ -248,6 +248,21 @@ a {
   }
 }
 
+.quarto-figure {
+  margin: 2.2rem 0;
+
+  img {
+    border: 1px solid $linie;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    color: $grau;
+    font-size: .9rem;
+    margin-top: .6rem;
+  }
+}
+
 .zurueck {
   margin-top: 3rem;
 

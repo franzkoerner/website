@@ -2,6 +2,7 @@
 title: "Partnerschaftsgewalt in EU-Staaten"
 subtitle: "Studienprojekt, 2026"
 description: "Vergleich von polizeilich erfassten Fällen und Umfragedaten zu Partnerschaftsgewalt in den EU-Staaten."
+lightbox: true
 ---
 
 ::: {.projekt-links}
@@ -20,6 +21,10 @@ Grundlage sind polizeiliche Statistiken und Umfragedaten des European Institute 
 ## Ergebnisse
 
 Die polizeilichen Statistiken allein reichen nicht aus, um das Ausmaß abzubilden. Für eine hohe Dunkelziffer zeigen sich zwei Ursachen. In Ländern wie Finnland führt eine hohe Sensibilisierung dazu, dass Frauen Gewalt eher in anonymen Umfragen angeben. In Ländern wie Ungarn oder Tschechien deutet dagegen eine schwach ausgebaute Hilfeinfrastruktur auf staatliche Barrieren hin.
+
+![Anteil der Frauen, die nach der Prävalenzumfrage in ihrem Leben intime Partnerschaftsgewalt erlebt haben.](praevalenz-2021.png){width="65%"}
+
+![Zusammenführung von Hell- und Dunkelfeld intimer Partnerschaftsgewalt unter Berücksichtigung der Hilfeinfrastruktur.](hell-und-dunkelfeld.png)
 
 ::: {.zurueck}
 [Alle Projekte](../../projekte.qmd)

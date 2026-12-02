@@ -48,7 +48,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-89827e20fce7eca6cb7f6140c5f2b14d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-edb65527547e7f1bc6c62b3ea72d5719.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,10 +84,11 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../../fonts.css">
 <meta property="og:title" content="Prognose der Cash-Quote von US-Unternehmen – Franz Körner">
 <meta property="og:description" content="Vergleich von sechs Modellen, die den Kassenbestand von US-Unternehmen aus ihren SEC-Bilanzdaten vorhersagen.">
-<meta property="og:image" content="https://franzkoerner.com/bilder/portrait.jpg">
+<meta property="og:image" content="https://franzkoerner.com/projekte/cash-holdings/modellvergleich.png">
 <meta property="og:site_name" content="Franz Körner">
-<meta property="og:image:height" content="1000">
-<meta property="og:image:width" content="1000">
+<meta property="og:image:alt" content="Kreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse.">
+<meta property="og:image:height" content="960">
+<meta property="og:image:width" content="1344">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Zum Hauptinhalt springen</a>
@@ -177,6 +181,18 @@ ul.task-list li input[type="checkbox"] {
 <section id="ergebnisse" class="level2">
 <h2 class="anchored" data-anchor-id="ergebnisse">Ergebnisse</h2>
 <p>Gradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&amp;E-Intensität und Unternehmensgröße.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="modellvergleich.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Kreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse."><img src="modellvergleich.png" class="img-fluid figure-img" alt="Kreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse."></a></p>
+<figcaption>Kreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="variablenwichtigkeit.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Variablenwichtigkeit im Random Forest."><img src="variablenwichtigkeit.png" class="img-fluid figure-img" alt="Variablenwichtigkeit im Random Forest."></a></p>
+<figcaption>Variablenwichtigkeit im Random Forest.</figcaption>
+</figure>
+</div>
 <div class="zurueck">
 <p><a href="../../projekte.html">Alle Projekte</a></p>
 </div>
@@ -699,6 +715,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

@@ -2,6 +2,7 @@
 title: "Prognose der Cash-Quote von US-Unternehmen"
 subtitle: "Studienprojekt an der Martin-Luther-Universität Halle-Wittenberg, 2026"
 description: "Vergleich von sechs Modellen, die den Kassenbestand von US-Unternehmen aus ihren SEC-Bilanzdaten vorhersagen."
+lightbox: true
 ---
 
 ::: {.projekt-links}
@@ -22,6 +23,10 @@ Verglichen habe ich OLS, Elastic Net, einen Entscheidungsbaum, Random Forest, Gr
 ## Ergebnisse
 
 Gradient Boosting liefert die besten Prognosen. Die nichtlinearen Modelle schneiden deutlich besser ab als OLS und Elastic Net, die Hauptkomponentenanalyse verschlechtert dagegen alle Modelle. Die wichtigsten Einflussgrößen sind Liquidität, F&E-Intensität und Unternehmensgröße.
+
+![Kreuzvalidierter RMSE der Modelle, jeweils mit und ohne Hauptkomponentenanalyse.](modellvergleich.png)
+
+![Variablenwichtigkeit im Random Forest.](variablenwichtigkeit.png)
 
 ::: {.zurueck}
 [Alle Projekte](../../projekte.qmd)
